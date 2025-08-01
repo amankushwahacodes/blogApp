@@ -1,3 +1,16 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+
+body {
+    background-color: #fcf8f2;
+    width : 100vw;
+    overflow-x : hidden;
+    font-family: 'Poppins','Cambria','sans-serif';
+}
+
+.animatedButton{
+    animation-duration: 10000ms;
+}
